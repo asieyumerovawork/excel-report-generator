@@ -1,0 +1,25 @@
+Date,Product,Region,Units,Unit Price,Revenue
+2026-01-03,Starter,North,12,5.00,60.00
+2026-01-05,Pro,South,6,15.00,90.00
+2026-01-07,Enterprise,East,2,40.00,80.00
+2026-01-09,Starter,West,18,5.00,90.00
+2026-01-11,Pro,North,9,15.00,135.00
+2026-01-13,Enterprise,South,3,40.00,120.00
+2026-01-15,Starter,East,14,5.00,70.00
+2026-01-17,Pro,West,7,15.00,105.00
+2026-01-19,Enterprise,North,4,40.00,160.00
+2026-01-21,Starter,South,22,5.00,110.00
+2026-01-23,Pro,East,11,15.00,165.00
+2026-01-25,Enterprise,West,5,40.00,200.00
+2026-02-02,Starter,North,16,5.00,80.00
+2026-02-04,Pro,South,8,15.00,120.00
+2026-02-06,Enterprise,East,3,40.00,120.00
+2026-02-08,Starter,West,20,5.00,100.00
+2026-02-10,Pro,North,10,15.00,150.00
+2026-02-12,Enterprise,South,4,40.00,160.00
+2026-02-14,Starter,East,15,5.00,75.00
+2026-02-16,Pro,West,9,15.00,135.00
+2026-02-18,Enterprise,North,6,40.00,240.00
+2026-02-20,Starter,South,24,5.00,120.00
+2026-02-22,Pro,East,12,15.00,180.00
+2026-02-24,Enterprise,West,7,40.00,280.00
